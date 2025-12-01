@@ -1,0 +1,53 @@
+[
+  {
+    "name": "Weather App",
+    "desc": "Developed a Weather App using HTML, CSS, and JavaScript that fetches and displays real-time weather data from an external API with a clean, responsive UI.",
+    "image": "weatherapp",
+    "category": "#",
+    "links": {
+      "view": "https://siva-weatherapp.netlify.app",
+      "code": "https://github.com/sivakumar0412/siva-weatherapp.git"
+    }
+  },
+  {
+    "name": "Steganography project",
+    "desc": "Developed a Steganography application using Python and OpenCV to securely hide and extract encrypted text messages inside images with password protection.",
+    "image": "steganography",
+    "category": "android",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/sivakumar0412/Steganography_project.git"
+    }
+  },
+  {
+    "name": "Online quiz application",
+    "desc": "Built an Online Quiz Application using HTML, CSS, JavaScript, and API integration to deliver dynamic quizzes with real-time scoring and responsive UI.",
+    "image": "quizapp",
+    "category": "android",
+    "links": {
+      "view": "https://online-quiz-application-alpha.vercel.app",
+      "code": "https://github.com/sivakumar0412/Online-quiz-application.git"
+    }
+  },
+  {
+    "name": "Portfolio Website",
+    "desc": "Personal Portfolio Website. Don't Need Much Info About It, Just Scroll Down. You're Here Only!",
+    "image": "portfolio1",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/jigar-sable/Portfolio-Website"
+    }
+  },
+
+  {
+    "name": "REAL TIME COLLABORATIVE DOCUMENT EDITOR",
+    "desc": "Developed a Real-Time Collaborative Document Editor using modern web technologies to enable multi-user document editing with instant synchronization and version management..",
+    "image": "real time",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/sivakumar0412/REAL-TIME-COLLABORATIVE-DOCUMENT-EDITOR.git"
+    }
+  }
+]
